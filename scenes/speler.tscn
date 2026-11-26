@@ -763,6 +763,7 @@ animations = [{
 
 [node name="Speler" type="CharacterBody2D" unique_id=1198607938]
 collision_layer = 2
+floor_constant_speed = true
 script = ExtResource("1_i7q23")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="." unique_id=279396231]
@@ -779,5 +780,5 @@ shape = SubResource("CircleShape2D_l2nsq")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=713704466]
 position = Vector2(0, -10)
-zoom = Vector2(5, 5)
+zoom = Vector2(4, 4)
 position_smoothing_enabled = true

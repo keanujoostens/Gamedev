@@ -56,7 +56,7 @@ func _physics_process(delta: float) -> void:
 		velocity.x = direction * SPEED
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
-	if position.y > 400:
+	if position.y > 300:
 		position = Vector2.ZERO
 		velocity = Vector2.ZERO
 	
